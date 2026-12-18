@@ -1,0 +1,20 @@
+{
+  "name": "heri/php-resi",
+  "description": "Track Indonesian parcel deliveries through cekresi.com.",
+  "type": "library",
+  "license": "MIT",
+  "require": {
+    "php": "^8.1",
+    "ext-curl": "*",
+    "ext-dom": "*",
+    "ext-openssl": "*"
+  },
+  "autoload": {
+    "psr-4": {
+      "CekResi\\": "src/"
+    }
+  },
+  "scripts": {
+    "test": "php tests/run.php"
+  }
+}

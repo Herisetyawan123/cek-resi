@@ -1,0 +1,20 @@
+{
+  "name": "heri/php-resi-demo",
+  "description": "Demo application for the heri/php-resi package.",
+  "type": "project",
+  "license": "MIT",
+  "repositories": [
+    {
+      "type": "path",
+      "url": "..",
+      "options": {
+        "versions": {
+          "heri/php-resi": "1.0.0"
+        }
+      }
+    }
+  ],
+  "require": {
+    "heri/php-resi": "^1.0"
+  }
+}

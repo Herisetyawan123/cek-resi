@@ -13,7 +13,7 @@ Library PHP untuk melacak kiriman Indonesia melalui cekresi.com. Bentuk data has
 Di dalam project PHP:
 
 ```bash
-composer require heri/php-resi
+composer require hstywn/php-resi
 ```
 
 Selama package belum diterbitkan ke Packagist, tambahkan folder ini sebagai repository lokal di `composer.json` project:
@@ -27,7 +27,7 @@ Selama package belum diterbitkan ke Packagist, tambahkan folder ini sebagai repo
     }
   ],
   "require": {
-    "heri/php-resi": "*"
+    "hstywn/php-resi": "*"
   }
 }
 ```

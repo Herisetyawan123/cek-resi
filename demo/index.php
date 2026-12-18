@@ -103,7 +103,7 @@ $modeLabel = $tracker->isDemo() ? 'Demo · data sampel' : 'Live · cekresi.com';
       <h1>Demo cek resi</h1>
       <span class="mode"><?= $escape($modeLabel) ?></span>
     </header>
-    <p class="intro">Contoh aplikasi PHP yang menggunakan package <code>heri/php-resi</code>.</p>
+    <p class="intro">Contoh aplikasi PHP yang menggunakan package <code>hstywn/php-resi</code>.</p>
 
     <form method="get">
       <select name="courier" aria-label="Kurir">

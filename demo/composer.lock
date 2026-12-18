@@ -7,7 +7,7 @@
     "content-hash": "0a495b823782b7dc59faf28ece74eb65",
     "packages": [
         {
-            "name": "heri/php-resi",
+            "name": "hstywn/php-resi",
             "version": "1.0.0",
             "dist": {
                 "type": "path",

@@ -1,6 +1,6 @@
 # Demo PHP Resi
 
-Aplikasi contoh kecil yang memakai package `heri/php-resi` dari direktori induk.
+Aplikasi contoh kecil yang memakai package `hstywn/php-resi` dari direktori induk.
 
 ## Menjalankan
 

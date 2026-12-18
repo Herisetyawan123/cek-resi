@@ -1,6 +1,6 @@
 {
-  "name": "heri/php-resi-demo",
-  "description": "Demo application for the heri/php-resi package.",
+  "name": "hstywn/php-resi-demo",
+  "description": "Demo application for the hstywn/php-resi package.",
   "type": "project",
   "license": "MIT",
   "repositories": [
@@ -9,12 +9,12 @@
       "url": "..",
       "options": {
         "versions": {
-          "heri/php-resi": "1.0.0"
+          "hstywn/php-resi": "1.0.0"
         }
       }
     }
   ],
   "require": {
-    "heri/php-resi": "^1.0"
+    "hstywn/php-resi": "^1.0"
   }
 }
